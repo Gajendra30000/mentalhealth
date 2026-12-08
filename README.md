@@ -209,14 +209,4 @@ Through this project, I gained practical experience in:
 
 This project is developed for educational and learning purposes. The predicted score is not a medical diagnosis, psychological assessment, or substitute for professional mental health support.
 
-## 👨‍💻 Author
-
-**Nilesh Kamble**
-
-B.Tech – Artificial Intelligence and Data Science
-
-Interested in Data Science, Machine Learning, and Artificial Intelligence.
-
----
-
 ⭐ If you find this project interesting, consider giving this repository a star!
